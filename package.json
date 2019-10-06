@@ -5,11 +5,11 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "run:dev": "NODE_ENV=development nodemon ./dist/index.js",
-    "start:dev": "NODE_ENV=development webpack",
-    "build": "webpack",
-    "start": "node ./dist/index.js",
-    "dev": "NODE_PATH=./src ts-node src/index.ts "
+    "run:dev": "node init && NODE_ENV=development nodemon ./dist/index.js",
+    "start:dev": "node init && NODE_ENV=development webpack",
+    "build": "node init && webpack",
+    "start": "node init && node ./dist/index.js",
+    "dev": "node init && NODE_PATH=./src ts-node src/index.ts "
   },
   "keywords": [],
   "author": "",
